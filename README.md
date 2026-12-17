@@ -1,3 +1,12 @@
+# Yelp Reviews Sentiment Analysis
+
+Pipeline that processes 5GB+ of Yelp review data for sentiment analysis and business insights.
+
+![Pipeline](Working.png)
+
+**Tools:** Python, AWS S3, Snowflake, SQL, scikit-learn, XGBoost
+
+**Portfolio:** https://vaibhavbhimanawar.github.io/#yelp
 # Yelp Business Reviews Analysis
 
 Dataset: https://business.yelp.com/data/resources/open-dataset/
